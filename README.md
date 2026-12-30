@@ -100,8 +100,9 @@ Person detection uses [YOLOX](https://github.com/Megvii-BaseDetection/YOLOX) (Ap
 Built by [Ernesto Ilagan IV](https://ernestoilagan.netlify.app), with Claude as coding assistant.
 Not affiliated with Logitech.
 
-All rights reserved. The code is public so that you can read it. Please ask before you reuse it.
+You may use, change and share this code under the [MIT License](LICENSE). Keep the copyright notice with it.
+It comes without a warranty, so test it with your own camera before you rely on it.
 
 Third-party parts keep their own licenses: YOLOX models (Apache-2.0), PySide6 and pynput (LGPL),
 obsws-python (GPL-3.0), comtypes, mss and ONNX Runtime (MIT). They are installed by `setup.bat` and are
-not part of this repository.
+not part of this repository. If you share a finished build that contains them, their licenses apply to it too.

@@ -7,6 +7,7 @@ name = "ptz-controller"
 dynamic = ["version"]
 description = "Smooth, safe PTZ camera control with person auto-tracking (Logitech PTZ Pro 2 and other UVC PTZ cameras)"
 readme = "README.md"
+license = { file = "LICENSE" }
 requires-python = ">=3.10"
 dependencies = [
   "PySide6>=6.6",
